@@ -47,9 +47,8 @@ function App() {
             <Route path="/experience" element={<Experience />} />
             <Route path="/project" element={<Projects />} />
             <Route path="/about" element={<About />} />
-            <Route path="*" element={<Navigate to="/" />} />
-            <Route path="/TechStack" element={<div className="container" style={{ paddingTop: "130px", minHeight: "100vh" }}><Techstack /></div>} />
             <Route path="/About" element={<About />} />
+            <Route path="/TechStack" element={<div className="container" style={{ paddingTop: "130px", minHeight: "100vh" }}><Techstack /></div>} />
             {import.meta.env.DEV && PortfolioEditor && (
               <Route
                 path="/editor"
@@ -60,6 +59,7 @@ function App() {
                 }
               />
             )}
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
           <Footer />
         </div>
