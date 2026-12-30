@@ -16,6 +16,7 @@ const EMPTY_PROJECT = (nextId) => ({
   category: "Full Stack",
   techStack: ["React.js", "Node.js"],
   description: "",
+  highlights: [],
   ghLink: "",
   backendLink: "",
   demoLink: "",
@@ -58,6 +59,12 @@ function PortfolioEditor() {
         if (!out.backendLink?.trim()) delete out.backendLink;
         if (!out.demoLink?.trim()) delete out.demoLink;
         if (!out.featured) delete out.featured;
+        if (Array.isArray(out.highlights)) {
+          out.highlights = out.highlights
+            .map((line) => String(line).trim())
+            .filter(Boolean);
+          if (out.highlights.length === 0) delete out.highlights;
+        }
         return out;
       });
 
@@ -428,14 +435,32 @@ function PortfolioEditor() {
                     </Col>
 
                     <Col xs={12}>
-                      <Form.Label>Description</Form.Label>
+                      <Form.Label>Short Summary (shown on card)</Form.Label>
                       <Form.Control
                         as="textarea"
-                        rows={3}
+                        rows={2}
                         value={selectedProject.description || ""}
                         onChange={(e) =>
                           updateProject(selectedProjectIdx, {
                             description: e.target.value,
+                          })
+                        }
+                      />
+                    </Col>
+
+                    <Col xs={12}>
+                      <Form.Label>
+                        Key Features / Bullet Points (one per line — shown in
+                        &ldquo;...Show more&rdquo;)
+                      </Form.Label>
+                      <Form.Control
+                        as="textarea"
+                        rows={5}
+                        placeholder="Feature Name: Brief explanation of what it does"
+                        value={(selectedProject.highlights || []).join("\n")}
+                        onChange={(e) =>
+                          updateProject(selectedProjectIdx, {
+                            highlights: e.target.value.split("\n"),
                           })
                         }
                       />
