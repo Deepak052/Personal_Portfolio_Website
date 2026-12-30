@@ -81,12 +81,19 @@
         "React.js",
         "Redux Toolkit",
         "Tailwind CSS",
-        "Stripe",
-        "Razorpay"
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Bcrypt",
+        "Redis",
+        "Docker"
       ],
-      "description": "White-label multi-tenant e-commerce customer storefront (frontend-store) supporting product variants, wishlist, guest-to-user cart merging, coupons, ratings & reviews, and secure checkout.",
+      "description": "ShopSphere (Customer Storefront) is a responsive full-stack e-commerce web application built with the MERN stack (MongoDB, Express.js, React.js, Node.js), Tailwind CSS, and Redux Toolkit. It lets shoppers browse dynamic home and trending banners, search and filter products, select variants (color, material, size), manage a persistent cart and wishlist, and place orders through secure JWT + Bcrypt authentication with strict customer-only route and role isolation. The backend uses normalized MongoDB schemas, Redis caching for faster data access, and Docker for containerization.\n\nCore User-Side Features\nDiscovery & Browsing: Responsive storefront UI built with Tailwind CSS featuring dynamic home and trending banners, product search, and filtering.\n\nProduct Details & Variants: Support for dynamic variant selection across attributes such as color, material, and size.\n\nCart & Wishlist: Integrated shopping cart management and wishlist functionality, with frontend state centralized in Redux Toolkit.\n\nOrder Workflow: End-to-end customer order placement and processing backed by normalized MongoDB schemas for users, products, and orders.\n\nAuthentication & Access Control: Secure JWT and Bcrypt authentication with protected frontend routes so customer accounts stay isolated from admin and vendor workflows.\n\nPerformance & Deployment: Redis caching layer to speed up repeated catalog reads, Docker containerization, and cloud deployment.",
       "ghLink": "https://github.com/Deepak052/MERN-E-commerce-Project/tree/main/frontend-store",
-      "featured": true
+      "featured": true,
+      "demoLink": "shopsphereapp.netlify.app",
+      "backendLink": "https://github.com/Deepak052/MERN-E-commerce-Project/tree/main/backend"
     },
     {
       "id": 2,
@@ -97,29 +104,21 @@
         "React.js",
         "Redux Toolkit",
         "Tailwind CSS",
-        "Chart.js",
-        "RBAC"
-      ],
-      "description": "Unified merchant and SuperAdmin workspace (frontend-partner) featuring tenant onboarding, dynamic permission-guarded sidebar, granular staff RBAC, catalog/variant CRUD, Razorpay config, and audit logs.",
-      "ghLink": "https://github.com/Deepak052/MERN-E-commerce-Project/tree/main/frontend-partner",
-      "featured": true
-    },
-    {
-      "id": 3,
-      "image": "shopsphere-api.svg",
-      "title": "ShopSphere — Multi-Tenant API Gateway",
-      "category": "ShopSphere",
-      "techStack": [
         "Node.js",
         "Express.js",
         "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Bcrypt",
         "Redis",
         "Docker",
-        "JWT"
+        "Docker Compose"
       ],
-      "description": "Express v1 multi-tenant SaaS backend with AsyncLocalStorage request context, automatic Mongoose tenant query isolation, transactional provisioning, Redis caching layer, and Docker Compose setup.",
-      "ghLink": "https://github.com/Deepak052/MERN-E-commerce-Project",
-      "featured": true
+      "description": "ShopSphere (Vendor / Partner Portal) is a B2B store-management web application built with the MERN stack (MongoDB, Express.js, React.js, Node.js), Tailwind CSS, and Redux Toolkit. It gives sellers a dedicated workspace to administer products, manage inventory, process orders, and monitor sales performance through a clean, responsive dashboard. The backend uses JWT + Bcrypt authentication, Redis caching, Docker containerization, and strict role-based access control separating vendor workflows from customer and admin portals—supported by a dedicated /api/auth/vendor auth route, vendor approval gating, and split BaseUser / VendorProfile MongoDB models.\n\nCore Partner / Vendor-Side Features\nProduct & Inventory Administration: Full product management modules enabling vendors to oversee catalog listings and store inventory from a dedicated dashboard.\n\nOrder Management & Sales Tracking: Tools for reviewing incoming orders, handling fulfillment status, and tracking store sales performance.\n\nDedicated Auth & Vendor Approval: Separate /api/auth/vendor authentication flow paired with admin-controlled vendor approval before store operations go live.\n\nNormalized Schema & RBAC: Strict role separation (vendor isolated from customer, admin, and superadmin) built on BaseUser and VendorProfile Mongoose models alongside JWT and Bcrypt authentication.\n\nIsolated Frontend Architecture: Scoped as a separate frontend-vendor application (running on port 3001) with its own Redux Toolkit store and Tailwind CSS configuration, decoupled from the customer storefront and admin panel.\n\nCaching & Containerization: Redis caching to speed up repeated backend reads, with Docker and Docker Compose supporting containerized services and reproducible local setups.",
+      "ghLink": "https://github.com/Deepak052/MERN-E-commerce-Project/tree/main/frontend-partner",
+      "featured": true,
+      "backendLink": "https://github.com/Deepak052/MERN-E-commerce-Project/tree/main/backend",
+      "demoLink": "https://shopspherepartner.netlify.app/"
     },
     {
       "id": 4,
@@ -128,13 +127,15 @@
       "category": "Full Stack",
       "techStack": [
         "React.js",
-        "Redux Toolkit",
         "Node.js",
+        "Express.js",
         "MongoDB",
-        "OAuth 2.0",
-        "JWT"
+        "Redis",
+        "Node.js Crypto",
+        "Base62",
+        "Google OAuth 2.0"
       ],
-      "description": "Production-ready full-stack URL shortener with custom aliases, expiry dates, password-protected links, QR Code Studio, Google OAuth 2.0, rate limiting, and click/device/browser analytics.",
+      "description": "Trimly (Deepak052/URL_SHORTNER) is a full-stack URL shortener and link-management web application built with the MERN stack (MongoDB, Express.js, React.js, Node.js), Redis, and Google OAuth 2.0. It generates compact short links using Base62 encoding and Node.js crypto, backed by MongoDB unique indexing for collision handling and Redis for caching and rate limiting. The platform supports custom aliases, password-protected links, expiration dates, secure cross-site cookie authentication with token rotation, and non-blocking analytics ingestion designed to keep redirect latency low.\n\nCore Features\nShort Code Generation & Collision Handling: Generates compact short codes via Node.js crypto and Base62 encoding, backed by MongoDB unique index checks to handle collisions cleanly.\n\nCustom Link Controls: Supports custom aliases, password-protected links, and expiration dates for managed short URLs.\n\nStreamlined Redirects & Async Analytics: Handles fast redirection (considering 301 vs. 302 caching trade-offs when click tracking matters) while offloading click analytics ingestion asynchronously so tracking doesn't block redirects.\n\nAuthentication & Session Security: Integrates Google OAuth 2.0, cross-site cookie authentication between frontend and backend, and secure token rotation.\n\nCaching & Rate Limiting: Uses Redis to cache hot link lookups and enforce rate limiting against abusive traffic.",
       "ghLink": "https://github.com/Deepak052/URL_SHORTNER",
       "demoLink": "https://trimlyshortner.netlify.app",
       "featured": true
@@ -261,45 +262,126 @@
   ],
   "skills": {
     "languages": [
-      { "icon": "DiJavascript1", "name": "JavaScript (ES6+)" },
-      { "icon": "SiTypescript", "name": "TypeScript" },
-      { "icon": "DiHtml5", "name": "HTML5" },
-      { "icon": "DiCss3", "name": "CSS3" }
+      {
+        "icon": "DiJavascript1",
+        "name": "JavaScript (ES6+)"
+      },
+      {
+        "icon": "SiTypescript",
+        "name": "TypeScript"
+      },
+      {
+        "icon": "DiHtml5",
+        "name": "HTML5"
+      },
+      {
+        "icon": "DiCss3",
+        "name": "CSS3"
+      }
     ],
     "frontend": [
-      { "icon": "DiReact", "name": "React.js" },
-      { "icon": "SiRedux", "name": "Redux Toolkit" },
-      { "icon": "SiTailwindcss", "name": "Tailwind CSS" },
-      { "icon": "DiBootstrap", "name": "Bootstrap" }
+      {
+        "icon": "DiReact",
+        "name": "React.js"
+      },
+      {
+        "icon": "SiRedux",
+        "name": "Redux Toolkit"
+      },
+      {
+        "icon": "SiTailwindcss",
+        "name": "Tailwind CSS"
+      },
+      {
+        "icon": "DiBootstrap",
+        "name": "Bootstrap"
+      }
     ],
     "backend": [
-      { "icon": "DiNodejsSmall", "name": "Node.js" },
-      { "icon": "SiExpress", "name": "Express.js" },
-      { "icon": "SiSocketdotio", "name": "Socket.IO" },
-      { "icon": "TbApi", "name": "RESTful APIs" }
+      {
+        "icon": "DiNodejsSmall",
+        "name": "Node.js"
+      },
+      {
+        "icon": "SiExpress",
+        "name": "Express.js"
+      },
+      {
+        "icon": "SiSocketdotio",
+        "name": "Socket.IO"
+      },
+      {
+        "icon": "TbApi",
+        "name": "RESTful APIs"
+      }
     ],
     "databases": [
-      { "icon": "SiMongodb", "name": "MongoDB" },
-      { "icon": "SiMysql", "name": "MySQL" },
-      { "icon": "SiRedis", "name": "Redis" }
+      {
+        "icon": "SiMongodb",
+        "name": "MongoDB"
+      },
+      {
+        "icon": "SiMysql",
+        "name": "MySQL"
+      },
+      {
+        "icon": "SiRedis",
+        "name": "Redis"
+      }
     ],
     "cloudAndAuth": [
-      { "icon": "SiJsonwebtokens", "name": "JWT & RBAC" },
-      { "icon": "SiGoogle", "name": "OAuth 2.0" },
-      { "icon": "SiAmazonwebservices", "name": "AWS EC2" },
-      { "icon": "SiRender", "name": "Render" },
-      { "icon": "SiNetlify", "name": "Netlify" }
+      {
+        "icon": "SiJsonwebtokens",
+        "name": "JWT & RBAC"
+      },
+      {
+        "icon": "SiGoogle",
+        "name": "OAuth 2.0"
+      },
+      {
+        "icon": "SiAmazonwebservices",
+        "name": "AWS EC2"
+      },
+      {
+        "icon": "SiRender",
+        "name": "Render"
+      },
+      {
+        "icon": "SiNetlify",
+        "name": "Netlify"
+      }
     ],
     "ai": [
-      { "icon": "SiOpenai", "name": "OpenAI API" },
-      { "icon": "SiGooglegemini", "name": "Google Gemini API" }
+      {
+        "icon": "SiOpenai",
+        "name": "OpenAI API"
+      },
+      {
+        "icon": "SiGooglegemini",
+        "name": "Google Gemini API"
+      }
     ],
     "tools": [
-      { "icon": "SiGit", "name": "Git" },
-      { "icon": "SiGithub", "name": "GitHub" },
-      { "icon": "SiDocker", "name": "Docker" },
-      { "icon": "SiPostman", "name": "Postman" },
-      { "icon": "VscVscode", "name": "VS Code" }
+      {
+        "icon": "SiGit",
+        "name": "Git"
+      },
+      {
+        "icon": "SiGithub",
+        "name": "GitHub"
+      },
+      {
+        "icon": "SiDocker",
+        "name": "Docker"
+      },
+      {
+        "icon": "SiPostman",
+        "name": "Postman"
+      },
+      {
+        "icon": "VscVscode",
+        "name": "VS Code"
+      }
     ]
   },
   "certifications": [
