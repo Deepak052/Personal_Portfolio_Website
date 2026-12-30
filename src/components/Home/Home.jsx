@@ -1,7 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import homeIcon from "../../assets/homeicons.svg";
-import ScrollToTop from "../ScrollToTop/ScrollToTop";
 
 import Home2 from "./Home2";
 import Type from "./Type";
@@ -9,8 +8,8 @@ import "./home.css";
 
 function Home() {
   return (
-    <section>
-      <Container fluid className="home-section" id="home">
+    <div>
+      <Container fluid className="home-section">
         <Container className="home-content">
           <Row>
             <Col md={7} className="home-header">
@@ -43,8 +42,7 @@ function Home() {
         </Container>
       </Container>
       <Home2 />
-      <ScrollToTop />
-    </section>
+    </div>
   );
 }
 

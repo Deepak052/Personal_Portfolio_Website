@@ -1,9 +1,8 @@
 .project-section {
   position: relative !important;
-  padding-top: 130px !important;
-  padding-bottom: 50px !important;
+  padding-top: 80px !important;
+  padding-bottom: 60px !important;
   background-color: var(--clr-bg) !important;
-  min-height: 100vh;
 }
 
 .project-heading {

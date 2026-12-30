@@ -1,19 +1,14 @@
-import React from "react";
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import "./scroll.css";
 import { AiOutlineArrowUp } from "react-icons/ai";
 
 const ScrollToTop = () => {
-  const [backToTopButtom, setBackTopButton] = useState(false);
+  const [showButton, setShowButton] = useState(false);
 
   useEffect(() => {
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > 100) {
-        setBackTopButton(true);
-      } else {
-        setBackTopButton(false);
-      }
-    });
+    const onScroll = () => setShowButton(window.scrollY > 250);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const scrollUp = () => {
@@ -23,14 +18,17 @@ const ScrollToTop = () => {
     });
   };
 
+  if (!showButton) return null;
+
   return (
-    <div className="App">
-      {backToTopButtom && (
-        <button className="scroll-up" onClick={scrollUp}>
-          <AiOutlineArrowUp />
-        </button>
-      )}
-    </div>
+    <button
+      type="button"
+      className="scroll-up"
+      onClick={scrollUp}
+      aria-label="Scroll back to top"
+    >
+      <AiOutlineArrowUp />
+    </button>
   );
 };
 

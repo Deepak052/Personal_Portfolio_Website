@@ -1,9 +1,8 @@
 .experience-section {
   position: relative;
-  padding-top: 130px;
+  padding-top: 80px;
   padding-bottom: 60px;
-  min-height: 100vh;
-  background-color: var(--clr-bg);
+  background-color: var(--clr-bg-alt);
 }
 
 .experience-heading {

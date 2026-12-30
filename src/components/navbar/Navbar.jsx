@@ -3,41 +3,109 @@ import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
 import { ThemeContext } from "../../Context/theme";
 import Container from "react-bootstrap/Container";
-import { Link, NavLink } from "react-router-dom";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import "./navbar.css";
 import data from "../../data.json";
 
-function NavBar() {
+const SECTION_LINKS = [
+  { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "experience", label: "Experience" },
+  { id: "projects", label: "Projects" },
+  { id: "techstack", label: "TechStack" },
+];
+
+function NavBar({ isLoading }) {
   const [expand, updateExpanded] = useState(false);
   const [navColour, updateNavbar] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
   const [{ themename, toggeltheme }] = useContext(ThemeContext);
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  function scrollHandler() {
-    if (window.scrollY >= 20) {
-      updateNavbar(true);
-    } else {
-      updateNavbar(false);
-    }
-  }
+  const isEditorPage = location.pathname === "/editor";
 
   useEffect(() => {
     const body = document.body;
     const toggle = document.querySelector(".toggle-inner");
     if (themename === "dark") {
       body.classList.add("dark-mode");
-      toggle.classList.add("toggle-active");
+      toggle?.classList.add("toggle-active");
     } else {
       body.classList.remove("dark-mode");
-      toggle.classList.remove("toggle-active");
+      toggle?.classList.remove("toggle-active");
     }
   }, [themename]);
 
   useEffect(() => {
-    window.addEventListener("scroll", scrollHandler);
+    const scrollHandler = () => {
+      updateNavbar(window.scrollY >= 20);
+
+      if (isEditorPage || isLoading) return;
+
+      const scrollPosition = window.scrollY + 140;
+      let current = "home";
+
+      for (const { id } of SECTION_LINKS) {
+        const section = document.getElementById(id);
+        if (!section) continue;
+        const top = section.getBoundingClientRect().top + window.scrollY;
+        if (top <= scrollPosition) {
+          current = id;
+        }
+      }
+
+      // Highlight the last section only when the page is genuinely scrollable and at the bottom
+      const docHeight = document.documentElement.scrollHeight;
+      if (
+        docHeight > window.innerHeight + 100 &&
+        window.innerHeight + window.scrollY >= docHeight - 40
+      ) {
+        current = SECTION_LINKS[SECTION_LINKS.length - 1].id;
+      }
+
+      setActiveSection(current);
+    };
+
+    if (!isLoading && !isEditorPage) {
+      const hashId = location.hash ? location.hash.replace("#", "") : "";
+      if (hashId && SECTION_LINKS.some((s) => s.id === hashId)) {
+        setActiveSection(hashId);
+      } else {
+        scrollHandler();
+      }
+    }
+
+    window.addEventListener("scroll", scrollHandler, { passive: true });
     return () => {
       window.removeEventListener("scroll", scrollHandler);
     };
-  }, []);
+  }, [isEditorPage, isLoading, location.hash, location.pathname]);
+
+  const handleSectionClick = (e, sectionId) => {
+    e.preventDefault();
+    updateExpanded(false);
+
+    if (isEditorPage) {
+      navigate(sectionId === "home" ? "/" : `/#${sectionId}`);
+      return;
+    }
+
+    setActiveSection(sectionId);
+    if (sectionId === "home") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (location.pathname !== "/" || location.hash) {
+        navigate("/", { replace: true });
+      }
+      return;
+    }
+
+    const el = document.getElementById(sectionId);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      window.history.replaceState(null, "", `/#${sectionId}`);
+    }
+  };
 
   return (
     <Navbar
@@ -61,48 +129,21 @@ function NavBar() {
         </Navbar.Toggle>
 
         <Navbar.Collapse id="responsive-navbar-nav">
-          <Nav className="ms-auto" defaultActiveKey="#home">
-            <Nav.Item>
-              <Nav.Link as={NavLink} to="/" onClick={() => updateExpanded(false)}>
-                Home
-              </Nav.Link>
-            </Nav.Item>
-            <Nav.Item>
-              <Nav.Link
-                as={NavLink}
-                to="/about"
-                onClick={() => updateExpanded(false)}
-              >
-                About
-              </Nav.Link>
-            </Nav.Item>
-            <Nav.Item>
-              <Nav.Link
-                as={NavLink}
-                to="/experience"
-                onClick={() => updateExpanded(false)}
-              >
-                Experience
-              </Nav.Link>
-            </Nav.Item>
-            <Nav.Item>
-              <Nav.Link
-                as={NavLink}
-                to="/project"
-                onClick={() => updateExpanded(false)}
-              >
-                Projects
-              </Nav.Link>
-            </Nav.Item>
-            <Nav.Item>
-              <Nav.Link
-                as={NavLink}
-                to="/TechStack"
-                onClick={() => updateExpanded(false)}
-              >
-                TechStack
-              </Nav.Link>
-            </Nav.Item>
+          <Nav className="ms-auto">
+            {SECTION_LINKS.map(({ id, label }) => (
+              <Nav.Item key={id}>
+                <a
+                  href={`/#${id}`}
+                  onClick={(e) => handleSectionClick(e, id)}
+                  className={`nav-link ${
+                    !isEditorPage && activeSection === id ? "active" : ""
+                  }`}
+                >
+                  {label}
+                </a>
+              </Nav.Item>
+            ))}
+
             {import.meta.env.DEV && (
               <Nav.Item>
                 <Nav.Link
@@ -114,6 +155,7 @@ function NavBar() {
                 </Nav.Link>
               </Nav.Item>
             )}
+
             <Nav.Item>
               <a
                 href={data.personalInfo.resumeLink}

@@ -3,7 +3,6 @@ import { Container, Row, Col, Modal, Button } from "react-bootstrap";
 import { CgWebsite } from "react-icons/cg";
 import { BsGithub } from "react-icons/bs";
 import { FaServer } from "react-icons/fa";
-import ScrollToTop from "../ScrollToTop/ScrollToTop";
 import ProjectCard from "./ProjectCards";
 import {
   normalizeExternalUrl,
@@ -206,8 +205,6 @@ function Projects() {
           </>
         )}
       </Modal>
-
-      <ScrollToTop />
     </Container>
   );
 }

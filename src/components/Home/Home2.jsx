@@ -10,7 +10,7 @@ function Home2() {
   const { personalInfo, socialLinks, about } = data;
 
   return (
-    <Container fluid className="home-about-section" id="about">
+    <Container fluid className="home-about-section" id="intro">
       <Container>
         <Row>
           <Col md={8} className="home-about-description">

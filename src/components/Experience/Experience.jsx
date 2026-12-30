@@ -2,7 +2,6 @@ import React from "react";
 import { Container, Row, Col, Card } from "react-bootstrap";
 import "./Experience.css";
 import data from "../../data.json";
-import ScrollToTop from "../ScrollToTop/ScrollToTop";
 
 function Experience() {
   return (
@@ -46,7 +45,6 @@ function Experience() {
           </Col>
         </Row>
       </Container>
-      <ScrollToTop />
     </Container>
   );
 }

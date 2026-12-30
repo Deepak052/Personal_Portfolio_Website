@@ -2,10 +2,8 @@ import React from "react";
 import { Container, Row, Col, Card } from "react-bootstrap";
 import { FaGraduationCap, FaCertificate } from "react-icons/fa";
 import Github from "./Github";
-import Techstack from "../TechStack/Techstack";
 import Aboutcard from "./AboutCard";
 import laptopImg from "../../assets/about.png";
-import ScrollToTop from "../ScrollToTop/ScrollToTop";
 import data from "../../data.json";
 
 import "./about.css";
@@ -84,13 +82,8 @@ function About() {
           </Col>
         </Row>
 
-        <div data-aos="fade-up">
-          <Techstack />
-        </div>
-
         <Github />
       </Container>
-      <ScrollToTop />
     </Container>
   );
 }
