@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg-chat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#132a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-chat)"/>
+  <rect x="20" y="20" width="600" height="360" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Left chat list -->
+  <rect x="20" y="20" width="192" height="360" rx="12" fill="#111827"/>
+  <rect x="200" y="20" width="12" height="360" fill="#111827"/>
+  <line x1="212" y1="20" x2="212" y2="380" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="38" y="52" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">GupShup</text>
+  <rect x="130" y="36" width="66" height="20" rx="10" fill="#064e3b"/>
+  <circle cx="142" cy="46" r="3" fill="#34d399"/>
+  <text x="150" y="49.5" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="600">Socket.IO</text>
+  <!-- Conversation items -->
+  <rect x="30" y="72" width="172" height="54" rx="9" fill="#1e293b" stroke="#0284c7"/>
+  <circle cx="54" cy="99" r="14" fill="#38bdf8"/>
+  <circle cx="64" cy="109" r="4" fill="#10b981" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="76" y="95" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Dev Team Room</text>
+  <text x="76" y="110" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">Deployed live on Vercel!</text>
+  <g transform="translate(30,136)">
+    <circle cx="24" cy="24" r="14" fill="#818cf8"/>
+    <circle cx="34" cy="34" r="4" fill="#10b981" stroke="#111827" stroke-width="1.5"/>
+    <text x="46" y="21" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Aarav Sharma</text>
+    <text x="46" y="35" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">WebSocket connected ⚡</text>
+  </g>
+  <g transform="translate(30,192)">
+    <circle cx="24" cy="24" r="14" fill="#f59e0b"/>
+    <text x="46" y="21" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Priya Verma</text>
+    <text x="46" y="35" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">Let's review the PR</text>
+  </g>
+  <g transform="translate(30,248)">
+    <circle cx="24" cy="24" r="14" fill="#fb7185"/>
+    <text x="46" y="21" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Design Sync</text>
+    <text x="46" y="35" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">New UI icons ready</text>
+  </g>
+  <!-- Right chat area -->
+  <rect x="212" y="20" width="408" height="54" fill="#111827"/>
+  <circle cx="240" cy="47" r="14" fill="#38bdf8"/>
+  <text x="264" y="44" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Dev Team Room</text>
+  <text x="264" y="58" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="9">● 4 members online · real-time sync</text>
+  <!-- Messages -->
+  <rect x="234" y="96" width="230" height="44" rx="12" fill="#1e293b"/>
+  <text x="250" y="116" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Hey! Is the Socket.IO backend live?</text>
+  <text x="250" y="131" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">10:42 AM</text>
+  <rect x="360" y="156" width="236" height="44" rx="12" fill="#03467a"/>
+  <text x="376" y="176" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Yep! Real-time delivery active ⚡</text>
+  <text x="536" y="191" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="8">10:42 AM ✓✓</text>
+  <rect x="234" y="216" width="268" height="44" rx="12" fill="#1e293b"/>
+  <text x="250" y="236" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Sub-100ms latency feels super smooth!</text>
+  <text x="250" y="251" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">10:43 AM</text>
+  <rect x="410" y="276" width="186" height="30" rx="12" fill="#0284c7" opacity="0.9"/>
+  <text x="426" y="295" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="10">Shipping v2 soon 🚀</text>
+  <!-- Composer -->
+  <rect x="232" y="324" width="320" height="38" rx="19" fill="#1e293b" stroke="#334155"/>
+  <text x="252" y="347" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Type a message...</text>
+  <circle cx="580" cy="343" r="19" fill="#10b981"/>
+  <polygon points="574,335 591,343 574,351 577,343" fill="#ffffff"/>
+</svg>

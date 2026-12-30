@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg-team" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-team)"/>
+  <rect x="20" y="20" width="600" height="360" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Top Header -->
+  <rect x="38" y="36" width="24" height="24" rx="6" fill="#6366f1"/>
+  <text x="50" y="53" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T</text>
+  <text x="70" y="52" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">TeamSync</text>
+  <text x="150" y="52" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="10">Kanban · RBAC · Email Invites</text>
+  <rect x="466" y="36" width="134" height="24" rx="12" fill="#312e81"/>
+  <text x="533" y="51.5" text-anchor="middle" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">OWNER · ADMIN · MEMBER</text>
+  <!-- Column 1: To Do -->
+  <g transform="translate(38,78)">
+    <rect width="176" height="282" rx="10" fill="#111827" stroke="#1e293b"/>
+    <circle cx="18" cy="22" r="5" fill="#94a3b8"/>
+    <text x="30" y="26" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">TO DO (3)</text>
+    <rect x="12" y="42" width="152" height="68" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="22" y="52" width="44" height="14" rx="4" fill="#7f1d1d"/>
+    <text x="44" y="62" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" font-weight="700">HIGH</text>
+    <text x="22" y="82" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">SMTP Invite Flow</text>
+    <text x="22" y="97" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">Crypto 24h token link</text>
+    <rect x="12" y="120" width="152" height="68" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="22" y="130" width="52" height="14" rx="4" fill="#78350f"/>
+    <text x="48" y="140" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" font-weight="700">MEDIUM</text>
+    <text x="22" y="160" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Workload Analytics</text>
+    <text x="22" y="175" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">Assignee breakdown</text>
+    <rect x="12" y="198" width="152" height="68" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="22" y="208" width="38" height="14" rx="4" fill="#064e3b"/>
+    <text x="41" y="218" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" font-weight="700">LOW</text>
+    <text x="22" y="238" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Role Transfer UI</text>
+    <text x="22" y="253" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">Project danger zone</text>
+  </g>
+  <!-- Column 2: In Progress -->
+  <g transform="translate(232,78)">
+    <rect width="176" height="282" rx="10" fill="#111827" stroke="#1e293b"/>
+    <circle cx="18" cy="22" r="5" fill="#38bdf8"/>
+    <text x="30" y="26" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">IN PROGRESS (2)</text>
+    <rect x="12" y="42" width="152" height="78" rx="8" fill="#1e293b" stroke="#0284c7" stroke-width="1.2"/>
+    <rect x="22" y="52" width="44" height="14" rx="4" fill="#7f1d1d"/>
+    <text x="44" y="62" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" font-weight="700">HIGH</text>
+    <text x="22" y="82" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">JWT Interceptors</text>
+    <text x="22" y="96" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">Auto-handle 401 expiry</text>
+    <rect x="22" y="106" width="132" height="4" rx="2" fill="#0f172a"/>
+    <rect x="22" y="106" width="90" height="4" rx="2" fill="#38bdf8"/>
+    <rect x="12" y="130" width="152" height="78" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="22" y="140" width="52" height="14" rx="4" fill="#78350f"/>
+    <text x="48" y="150" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" font-weight="700">MEDIUM</text>
+    <text x="22" y="170" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Redux Toolkit Store</text>
+    <text x="22" y="184" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">Auth, projects &amp; tasks</text>
+    <rect x="22" y="194" width="132" height="4" rx="2" fill="#0f172a"/>
+    <rect x="22" y="194" width="66" height="4" rx="2" fill="#818cf8"/>
+  </g>
+  <!-- Column 3: Done -->
+  <g transform="translate(426,78)">
+    <rect width="176" height="282" rx="10" fill="#111827" stroke="#1e293b"/>
+    <circle cx="18" cy="22" r="5" fill="#10b981"/>
+    <text x="30" y="26" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DONE (2)</text>
+    <rect x="12" y="42" width="152" height="68" rx="8" fill="#1e293b" stroke="#065f46"/>
+    <text x="22" y="64" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="700">✓ COMPLETED</text>
+    <text x="22" y="83" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">MongoDB Schemas</text>
+    <text x="22" y="98" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">ObjectId relations</text>
+    <rect x="12" y="120" width="152" height="68" rx="8" fill="#1e293b" stroke="#065f46"/>
+    <text x="22" y="142" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="700">✓ COMPLETED</text>
+    <text x="22" y="161" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">RBAC Middleware</text>
+    <text x="22" y="176" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">Hierarchy guard checks</text>
+  </g>
+</svg>

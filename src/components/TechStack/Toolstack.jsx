@@ -1,13 +1,21 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
-import { SiGithub, SiMysql } from "react-icons/si";
+import {
+  SiGit,
+  SiGithub,
+  SiDocker,
+  SiPostman,
+} from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 import data from "../../data.json";
+import "../About/about.css";
 
 const iconComponents = {
-  SiMysql,
+  SiGit,
+  SiGithub,
+  SiDocker,
+  SiPostman,
   VscVscode,
-  SiGithub
 };
 
 function Toolstack() {
@@ -16,7 +24,7 @@ function Toolstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
       <h1 data-aos="fade-right">
-        <span className="primary-header">Tools</span> I use
+        <span className="primary-header">Tools</span> I Use
       </h1>
 
       {(skills.tools || []).map((tool, index) => {
@@ -26,12 +34,14 @@ function Toolstack() {
         return (
           <Col
             xs={4}
+            sm={3}
             md={2}
             className="tech-icons"
             key={index}
             title={tool.name}
           >
             <Icon />
+            <span className="tech-icon-label">{tool.name}</span>
           </Col>
         );
       })}

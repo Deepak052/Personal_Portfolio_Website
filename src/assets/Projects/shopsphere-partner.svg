@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg-partner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="bar-partner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-partner)"/>
+  <!-- App Window -->
+  <rect x="20" y="20" width="600" height="360" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Sidebar -->
+  <rect x="20" y="20" width="150" height="360" rx="12" fill="#111827"/>
+  <rect x="158" y="20" width="12" height="360" fill="#111827"/>
+  <line x1="170" y1="20" x2="170" y2="380" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="34" y="36" width="22" height="22" rx="6" fill="#0284c7"/>
+  <text x="45" y="51" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">S</text>
+  <text x="64" y="47" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Partner Hub</text>
+  <text x="64" y="59" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="8">SuperAdmin &amp; Store</text>
+  <!-- Sidebar Items -->
+  <rect x="30" y="80" width="128" height="26" rx="6" fill="#03467a"/>
+  <text x="46" y="97" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Dashboard</text>
+  <text x="46" y="128" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Products &amp; SKUs</text>
+  <text x="46" y="156" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Categories</text>
+  <text x="46" y="184" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Orders &amp; Refunds</text>
+  <text x="46" y="212" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Coupons</text>
+  <text x="46" y="240" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Staff &amp; RBAC</text>
+  <text x="46" y="268" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Razorpay Keys</text>
+  <text x="46" y="296" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Audit Logs</text>
+  <rect x="32" y="332" width="124" height="32" rx="8" fill="#1e293b"/>
+  <circle cx="48" cy="348" r="7" fill="#10b981"/>
+  <text x="61" y="346" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600">PermissionGuard</text>
+  <text x="61" y="357" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="7.5">RBAC Active</text>
+  <!-- Top bar -->
+  <text x="192" y="48" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">ShopSphere Partner Console</text>
+  <rect x="498" y="32" width="102" height="24" rx="12" fill="#064e3b"/>
+  <circle cx="512" cy="44" r="3.5" fill="#34d399"/>
+  <text x="522" y="47.5" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">MULTI-TENANT</text>
+  <!-- KPI Cards -->
+  <g transform="translate(192,70)">
+    <rect width="130" height="72" rx="9" fill="#1e293b" stroke="#334155"/>
+    <text x="12" y="22" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9">Gross Revenue</text>
+    <text x="12" y="47" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">₹12.4L</text>
+    <text x="12" y="62" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="9">▲ +18.2% MoM</text>
+  </g>
+  <g transform="translate(332,70)">
+    <rect width="130" height="72" rx="9" fill="#1e293b" stroke="#334155"/>
+    <text x="12" y="22" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9">Active Tenants</text>
+    <text x="12" y="47" fill="#83c9ff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">48</text>
+    <text x="12" y="62" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="9">Isolated Schemas</text>
+  </g>
+  <g transform="translate(472,70)">
+    <rect width="130" height="72" rx="9" fill="#1e293b" stroke="#334155"/>
+    <text x="12" y="22" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9">Orders Today</text>
+    <text x="12" y="47" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">1,284</text>
+    <text x="12" y="62" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="9">99.4% fulfilled</text>
+  </g>
+  <!-- Analytics Chart Card -->
+  <rect x="192" y="156" width="270" height="122" rx="9" fill="#1e293b" stroke="#334155"/>
+  <text x="206" y="177" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Tenant Revenue Overview</text>
+  <line x1="208" y1="262" x2="446" y2="262" stroke="#334155" stroke-width="1"/>
+  <rect x="216" y="228" width="20" height="34" rx="4" fill="url(#bar-partner)"/>
+  <rect x="246" y="212" width="20" height="50" rx="4" fill="url(#bar-partner)"/>
+  <rect x="276" y="220" width="20" height="42" rx="4" fill="url(#bar-partner)"/>
+  <rect x="306" y="198" width="20" height="64" rx="4" fill="url(#bar-partner)"/>
+  <rect x="336" y="206" width="20" height="56" rx="4" fill="url(#bar-partner)"/>
+  <rect x="366" y="188" width="20" height="74" rx="4" fill="url(#bar-partner)"/>
+  <rect x="396" y="194" width="20" height="68" rx="4" fill="url(#bar-partner)"/>
+  <rect x="426" y="180" width="20" height="82" rx="4" fill="#38bdf8"/>
+  <!-- Roles Panel -->
+  <rect x="472" y="156" width="130" height="122" rx="9" fill="#1e293b" stroke="#334155"/>
+  <text x="484" y="177" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Access Matrix</text>
+  <rect x="484" y="189" width="106" height="22" rx="5" fill="#0f172a"/>
+  <text x="492" y="203" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">SuperAdmin</text>
+  <circle cx="578" cy="200" r="3.5" fill="#34d399"/>
+  <rect x="484" y="217" width="106" height="22" rx="5" fill="#0f172a"/>
+  <text x="492" y="231" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">Merchant Admin</text>
+  <circle cx="578" cy="228" r="3.5" fill="#34d399"/>
+  <rect x="484" y="245" width="106" height="22" rx="5" fill="#0f172a"/>
+  <text x="492" y="259" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">Staff / Employee</text>
+  <circle cx="578" cy="256" r="3.5" fill="#fbbf24"/>
+  <!-- Audit Log Table -->
+  <rect x="192" y="290" width="410" height="74" rx="9" fill="#1e293b" stroke="#334155"/>
+  <text x="206" y="310" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Recent Audit Activity</text>
+  <rect x="206" y="320" width="382" height="16" rx="3" fill="#0f172a"/>
+  <text x="214" y="331" fill="#38bdf8" font-family="monospace" font-size="8.5">tenant:provision</text>
+  <text x="330" y="331" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">New partner store onboarded</text>
+  <text x="548" y="331" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="8">OK</text>
+  <rect x="206" y="340" width="382" height="16" rx="3" fill="#0f172a" opacity="0.65"/>
+  <text x="214" y="351" fill="#fbbf24" font-family="monospace" font-size="8.5">rbac:products:update</text>
+  <text x="330" y="351" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">Variant SKU pricing synced</text>
+  <text x="548" y="351" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="8">2m ago</text>
+</svg>

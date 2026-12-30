@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, lazy, Suspense } from "react";
 import Preloader from "./components/preloader/Preloader";
 import Navbar from "./components/navbar/Navbar";
 import Home from "./components/Home/Home";
@@ -18,6 +18,10 @@ import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Experience from "./components/Experience/Experience";
+
+const PortfolioEditor = import.meta.env.DEV
+  ? lazy(() => import("./components/Editor/PortfolioEditor"))
+  : null;
 
 function App() {
   const [load, upadateLoad] = useState(true);
@@ -44,8 +48,18 @@ function App() {
             <Route path="/project" element={<Projects />} />
             <Route path="/about" element={<About />} />
             <Route path="*" element={<Navigate to="/" />} />
-            <Route path="/TechStack" element={<div style={{ paddingTop: "100px" }}><Techstack /></div>} />
+            <Route path="/TechStack" element={<div className="container" style={{ paddingTop: "130px", minHeight: "100vh" }}><Techstack /></div>} />
             <Route path="/About" element={<About />} />
+            {import.meta.env.DEV && PortfolioEditor && (
+              <Route
+                path="/editor"
+                element={
+                  <Suspense fallback={null}>
+                    <PortfolioEditor />
+                  </Suspense>
+                }
+              />
+            )}
           </Routes>
           <Footer />
         </div>

@@ -4,10 +4,10 @@ import data from "../../data.json";
 
 function Type() {
   const roles = [
-    data.personalInfo.role,           // Full Stack Developer
-    data.personalInfo.currentRole,    // Frontend Developer
+    data.personalInfo.currentRole,
+    data.personalInfo.role,
+    "MERN Stack Developer",
     "React.js Developer",
-    "MERN Stack Enthusiast"
   ];
 
   return (

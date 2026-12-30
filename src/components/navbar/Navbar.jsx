@@ -103,6 +103,17 @@ function NavBar() {
                 TechStack
               </Nav.Link>
             </Nav.Item>
+            {import.meta.env.DEV && (
+              <Nav.Item>
+                <Nav.Link
+                  as={NavLink}
+                  to="/editor"
+                  onClick={() => updateExpanded(false)}
+                >
+                  Edit
+                </Nav.Link>
+              </Nav.Item>
+            )}
             <Nav.Item>
               <a
                 href={data.personalInfo.resumeLink}

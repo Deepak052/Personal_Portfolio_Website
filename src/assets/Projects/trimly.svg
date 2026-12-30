@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg-trimly" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="area-trimly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-trimly)"/>
+  <rect x="20" y="20" width="600" height="360" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Header -->
+  <circle cx="48" cy="52" r="12" fill="#0284c7"/>
+  <path d="M43 52 L53 52 M48 47 L53 52 L48 57" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="68" y="57" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Trimly</text>
+  <text x="122" y="57" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="10">URL Shortener &amp; Analytics</text>
+  <rect x="478" y="40" width="122" height="24" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="539" y="56" text-anchor="middle" fill="#a5b4fc" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600">Google OAuth 2.0</text>
+  <!-- Shorten Input Bar -->
+  <rect x="38" y="80" width="564" height="48" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="56" y="109" fill="#94a3b8" font-family="monospace" font-size="11">https://example.com/very/long/campaign-url?ref=portfolio</text>
+  <rect x="488" y="89" width="104" height="30" rx="7" fill="#0284c7"/>
+  <text x="540" y="108" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Shorten URL</text>
+  <!-- Options row -->
+  <g transform="translate(38,140)">
+    <rect width="110" height="22" rx="11" fill="#1e293b"/>
+    <text x="55" y="14.5" text-anchor="middle" fill="#83c9ff" font-family="Segoe UI, Arial, sans-serif" font-size="9">Custom Alias</text>
+    <rect x="120" width="110" height="22" rx="11" fill="#1e293b"/>
+    <text x="175" y="14.5" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="9">Expiry Date</text>
+    <rect x="240" width="120" height="22" rx="11" fill="#1e293b"/>
+    <text x="300" y="14.5" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="9">Password Lock</text>
+    <rect x="370" width="116" height="22" rx="11" fill="#1e293b"/>
+    <text x="428" y="14.5" text-anchor="middle" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="9">Rate Limited API</text>
+  </g>
+  <!-- Analytics Timeline Card -->
+  <rect x="38" y="178" width="386" height="182" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="56" y="202" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Click Activity &amp; Analytics</text>
+  <text x="328" y="202" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">4,820 clicks</text>
+  <path d="M58 310 L102 288 L146 296 L190 256 L234 268 L278 232 L322 246 L366 218 L404 228 L404 316 L58 316 Z" fill="url(#area-trimly)"/>
+  <polyline points="58,310 102,288 146,296 190,256 234,268 278,232 322,246 366,218 404,228" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Device bars -->
+  <text x="58" y="338" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9">Mobile 64%</text>
+  <rect x="120" y="331" width="120" height="7" rx="3.5" fill="#0f172a"/>
+  <rect x="120" y="331" width="77" height="7" rx="3.5" fill="#38bdf8"/>
+  <text x="256" y="338" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9">Desktop 36%</text>
+  <rect x="322" y="331" width="82" height="7" rx="3.5" fill="#0f172a"/>
+  <rect x="322" y="331" width="32" height="7" rx="3.5" fill="#818cf8"/>
+  <!-- QR Studio Card -->
+  <rect x="440" y="178" width="162" height="182" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="521" y="200" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">QR Code Studio</text>
+  <rect x="471" y="212" width="100" height="100" rx="10" fill="#ffffff"/>
+  <!-- Simplified QR pattern -->
+  <g fill="#0f172a" transform="translate(481,222)">
+    <rect x="0" y="0" width="24" height="24" rx="2"/>
+    <rect x="4" y="4" width="16" height="16" fill="#ffffff"/>
+    <rect x="8" y="8" width="8" height="8" fill="#0284c7"/>
+    <rect x="56" y="0" width="24" height="24" rx="2"/>
+    <rect x="60" y="4" width="16" height="16" fill="#ffffff"/>
+    <rect x="64" y="8" width="8" height="8" fill="#0f172a"/>
+    <rect x="0" y="56" width="24" height="24" rx="2"/>
+    <rect x="4" y="60" width="16" height="16" fill="#ffffff"/>
+    <rect x="8" y="64" width="8" height="8" fill="#0f172a"/>
+    <rect x="32" y="4" width="8" height="8"/>
+    <rect x="44" y="12" width="8" height="8"/>
+    <rect x="32" y="28" width="12" height="12" fill="#0284c7"/>
+    <rect x="48" y="32" width="8" height="8"/>
+    <rect x="64" y="36" width="12" height="8"/>
+    <rect x="32" y="52" width="8" height="12"/>
+    <rect x="44" y="60" width="16" height="8"/>
+    <rect x="68" y="56" width="12" height="20"/>
+    <rect x="4" y="34" width="16" height="8"/>
+    <rect x="48" y="72" width="12" height="8"/>
+  </g>
+  <rect x="458" y="324" width="126" height="24" rx="6" fill="#0f172a"/>
+  <text x="521" y="339.5" text-anchor="middle" fill="#83c9ff" font-family="monospace" font-size="9">trimly/a9K2</text>
+</svg>

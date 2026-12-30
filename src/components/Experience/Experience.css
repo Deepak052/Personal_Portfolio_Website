@@ -1,60 +1,96 @@
 .experience-section {
-    padding: 50px 0;
+  position: relative;
+  padding-top: 130px;
+  padding-bottom: 60px;
+  min-height: 100vh;
+  background-color: var(--clr-bg);
 }
 
 .experience-heading {
-    font-size: 2.5rem;
-    font-weight: bold;
-    text-align: center;
-    color: white;
+  font-size: 2.3rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--clr-txt);
+  margin-bottom: 2rem;
 }
 
 .experience-card {
-    border: none;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease;
+  background: var(--clr-bg-alt) !important;
+  color: var(--clr-txt) !important;
+  border: 1px solid rgba(131, 201, 255, 0.14) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow) !important;
+  padding: 10px;
+  text-align: left;
+  transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .experience-card:hover {
-    transform: translateY(-5px);
+  transform: translateY(-4px);
+  border-color: var(--clr-primary) !important;
+}
+
+.experience-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
 }
 
 .experience-title {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: #1a73e8;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--clr-primary) !important;
+  margin-bottom: 4px;
 }
 
-.experience-card .card-subtitle {
-    font-size: 1.1rem;
-    font-weight: 500;
+.experience-company {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--clr-txt) !important;
+  opacity: 0.85;
 }
 
-.experience-card .card-text ul {
-    list-style-type: disc;
-    padding-left: 20px;
+.experience-duration {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--clr-primary);
+  border: 1px solid var(--clr-primary);
+  border-radius: 999px;
+  padding: 4px 14px;
+  white-space: nowrap;
 }
 
-.experience-card .card-text li {
-    margin-bottom: 10px;
-    font-size: 1rem;
-    line-height: 1.5;
+.experience-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.experience-list li {
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--clr-txt);
+  opacity: 0.92;
 }
 
 @media (max-width: 768px) {
-    .experience-heading {
-        font-size: 2rem;
-    }
+  .experience-heading {
+    font-size: 1.9rem;
+  }
 
-    .experience-title {
-        font-size: 1.3rem;
-    }
+  .experience-title {
+    font-size: 1.2rem;
+  }
 
-    .experience-card .card-subtitle {
-        font-size: 1rem;
-    }
+  .experience-company {
+    font-size: 0.92rem;
+  }
 
-    .experience-card .card-text li {
-        font-size: 0.9rem;
-    } }
+  .experience-list li {
+    font-size: 0.9rem;
+  }
+}

@@ -34,11 +34,7 @@ function Home2() {
 
               <br />
               <br />
-              {about.summary} using{" "}
-              <i className="primary-header">
-                {about.techHighlight.join(", ")}
-              </i>
-              .
+              {about.summary}
 
               <br />
               <br />
